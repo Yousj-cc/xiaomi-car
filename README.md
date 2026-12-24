@@ -62,3 +62,7 @@ deviceId 可自动生成，不要用主账号直连。
 ## License
 
 MIT
+
+## License
+
+MIT + NO CLAUDE License (MITNC-1.0) — see [LICENSE](LICENSE). No Claude / Anthropic use permitted.
